@@ -1,0 +1,14 @@
+### Trinkets for buffs, upgradable
+Ref: https://discordapp.com/channels/1328761294085554176/1335320509197320264
+
+### Pendants (extension of Trinkets)
+Ref: https://discordapp.com/channels/1328761294085554176/1335375334761173074
+
+### Gear Tiers:
+https://discordapp.com/channels/1328761294085554176/1335350371761000478
+
+### Gear "vaults" (?) (start from scratch everytime)
+https://discordapp.com/channels/1328761294085554176/1335340687478095932
+
+### Gear crafting (similar to tinker's):
+https://discordapp.com/channels/1328761294085554176/1335318495004463144
