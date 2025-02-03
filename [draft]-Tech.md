@@ -9,3 +9,6 @@ https://discordapp.com/channels/1328761294085554176/1335666152860287129
 
 ### Processors "showcase"
 https://discordapp.com/channels/1328761294085554176/1335757734058000414
+
+### Vault generation deep dive:
+https://discordapp.com/channels/1328761294085554176/1335666017740918885
