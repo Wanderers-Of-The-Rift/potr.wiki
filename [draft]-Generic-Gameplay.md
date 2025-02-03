@@ -1,15 +1,15 @@
-## Bosses with actual mechanics
+### Bosses with actual mechanics
 https://discordapp.com/channels/1328761294085554176/1335322333333946473
 
-## More overworld stuff to do/explore:
+### More overworld stuff to do/explore:
 https://discordapp.com/channels/1328761294085554176/1335330986686418976
 (add options for SkyBlock)
 
-## "Raids from vaults leak into the overworld (?):
+### "Raids from vaults leak into the overworld (?):
 https://discordapp.com/channels/1328761294085554176/1335847182879948811
 
-##More difficulty settings (both objective and mods, and timer):
+### More difficulty settings (both objective and mods, and timer):
 https://discordapp.com/channels/1328761294085554176/1335679173162700941
 
-##Abilities (not developed in the thread):
+### Abilities (not developed in the thread):
 https://discordapp.com/channels/1328761294085554176/1335928999473578084
