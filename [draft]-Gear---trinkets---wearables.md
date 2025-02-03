@@ -1,3 +1,6 @@
+### Thoughts about gear balancing
+https://discordapp.com/channels/1328761294085554176/1335666090927456358
+
 ### Trinkets for buffs, upgradable
 Ref: https://discordapp.com/channels/1328761294085554176/1335320509197320264
 
