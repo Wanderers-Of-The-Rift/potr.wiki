@@ -6,3 +6,6 @@ https://discordapp.com/channels/1328761294085554176/1335475989009924118
 
 ### Quest system:
 https://discordapp.com/channels/1328761294085554176/1335674870662697072
+
+### Ability system:
+https://discordapp.com/channels/1328761294085554176/1335685067632017582
