@@ -3,3 +3,6 @@ https://discordapp.com/channels/1328761294085554176/1335395058517672089
 
 ### Character save system:
 https://discordapp.com/channels/1328761294085554176/1335477237612413058
+
+### Data Generation
+https://discordapp.com/channels/1328761294085554176/1335666152860287129
