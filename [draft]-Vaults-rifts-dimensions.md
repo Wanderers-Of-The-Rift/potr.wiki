@@ -44,6 +44,9 @@ https://discordapp.com/channels/1328761294085554176/1335341526179385395
 ### More reasons to fight mobs (ties in with locked loot containers):
 https://discordapp.com/channels/1328761294085554176/1335324989355724800
 
+### Looting system
+https://discordapp.com/channels/1328761294085554176/1335808242722410517
+
 ***
 
 ### Vault generation ideas/builds:
