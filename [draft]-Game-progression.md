@@ -20,6 +20,12 @@ https://discordapp.com/channels/1328761294085554176/1335475989009924118
 
 ***
 
+### Skill ideas:
+https://discord.com/channels/1328761294085554176/1336830795389603921
+(also with skill trees points and mod to potentially implement)
+
+***
+
 ### Ability system:
 https://discordapp.com/channels/1328761294085554176/1335685067632017582
 
