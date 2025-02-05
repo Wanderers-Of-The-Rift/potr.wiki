@@ -15,3 +15,8 @@ https://discordapp.com/channels/1328761294085554176/1335340687478095932
 
 ### Gear crafting (similar to tinker's):
 https://discordapp.com/channels/1328761294085554176/1335318495004463144
+
+### Gear stats through sockets:
+https://discord.com/channels/1328761294085554176/1336085902820376798
+
+(this might slightly conflict with "gear crafting similar to tinker's", might need to be discussed together with that to reach a "compromise"?)
