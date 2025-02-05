@@ -1,3 +1,6 @@
+### Terminology:
+https://discord.com/channels/1328761294085554176/1336023241193558137
+
 ### Framework:
 https://discordapp.com/channels/1328761294085554176/1335395058517672089
 
