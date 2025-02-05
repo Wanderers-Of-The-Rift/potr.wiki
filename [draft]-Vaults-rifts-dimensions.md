@@ -9,6 +9,11 @@ https://discordapp.com/channels/1328761294085554176/1335317440241995950
 
 ***
 
+### Minimaps:
+https://discord.com/channels/1328761294085554176/1336599100568633364
+
+***
+
 ### Crystal crafting (how to enter [vault])
 Can "curse" voluntarily to add more potential rewards
 Ref: https://discordapp.com/channels/1328761294085554176/1335634329061167284
@@ -46,6 +51,8 @@ https://discordapp.com/channels/1328761294085554176/1335643105285640202
 https://discordapp.com/channels/1328761294085554176/1335647253481918624
 ### Complete breakdown on vault types/objectives (plus the above 4):
 https://discordapp.com/channels/1328761294085554176/1335338938700795924
+### Loot (how much loot we want):
+https://discord.com/channels/1328761294085554176/1336406662646337626
 
 ***
 
