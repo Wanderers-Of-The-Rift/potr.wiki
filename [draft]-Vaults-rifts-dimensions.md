@@ -1,3 +1,14 @@
+## Generation ##
+
+### Vault generation ideas/builds:
+https://discordapp.com/channels/1328761294085554176/1335332340670398656
+### More vault gen ideas:
+https://discordapp.com/channels/1328761294085554176/1335317440241995950
+
+(more generation ideas/tools/constratins are being pointed out in #build-chat)
+
+***
+
 ### Crystal crafting (how to enter [vault])
 Can "curse" voluntarily to add more potential rewards
 Ref: https://discordapp.com/channels/1328761294085554176/1335634329061167284
@@ -49,7 +60,3 @@ https://discordapp.com/channels/1328761294085554176/1335808242722410517
 
 ***
 
-### Vault generation ideas/builds:
-https://discordapp.com/channels/1328761294085554176/1335332340670398656
-### More vault gen ideas:
-https://discordapp.com/channels/1328761294085554176/1335317440241995950
