@@ -13,3 +13,7 @@ https://discordapp.com/channels/1328761294085554176/1335679173162700941
 
 ### Abilities (not developed in the thread):
 https://discordapp.com/channels/1328761294085554176/1335928999473578084
+
+### Collectibles
+https://discord.com/channels/1328761294085554176/1336728751534248070
+(cross-reference in Lore/Gear/Generic Gameplay/Vaults as it affects all areas)
