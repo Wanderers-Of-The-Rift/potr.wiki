@@ -9,3 +9,7 @@ https://discord.com/channels/1328761294085554176/1336097102761296018
 
 ### Custom writing system:
 https://discord.com/channels/1328761294085554176/1336280276741132361
+
+### Collectibles
+https://discord.com/channels/1328761294085554176/1336728751534248070
+(cross-reference in Lore/Gear/Generic Gameplay/Vaults as it affects all areas)
