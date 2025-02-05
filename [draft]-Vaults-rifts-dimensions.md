@@ -22,6 +22,11 @@ Ref: https://discordapp.com/channels/1328761294085554176/1335634329061167284
 https://discordapp.com/channels/1328761294085554176/1335706350495203451
 (ties in with crystal cursing)
 
+### Dimension builder ideas
+https://discord.com/channels/1328761294085554176/1336151826290184317
+
+(might need to be merged with the 2 above)
+
 ***
 
 ### Upgradable vault "altars" (multiblock?)
