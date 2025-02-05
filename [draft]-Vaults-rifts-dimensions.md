@@ -75,3 +75,6 @@ https://discordapp.com/channels/1328761294085554176/1335808242722410517
 
 ***
 
+### Collectibles
+https://discord.com/channels/1328761294085554176/1336728751534248070
+(cross-reference in Lore/Gear/Generic Gameplay/Vaults as it affects all areas)
