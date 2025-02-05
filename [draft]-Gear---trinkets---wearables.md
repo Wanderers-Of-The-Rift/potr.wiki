@@ -1,3 +1,6 @@
+### Weapon Types
+https://discord.com/channels/1328761294085554176/1336355304887291985
+
 ### Thoughts about gear balancing
 https://discordapp.com/channels/1328761294085554176/1335666090927456358
 
