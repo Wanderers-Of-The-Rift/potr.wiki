@@ -54,6 +54,9 @@ https://discordapp.com/channels/1328761294085554176/1335341383069732884
 https://discordapp.com/channels/1328761294085554176/1335643105285640202
 ### Mod-unlock-related vaults:
 https://discordapp.com/channels/1328761294085554176/1335647253481918624
+### Vault Resource Creation:
+https://discord.com/channels/1328761294085554176/1336421889001783306
+(tangent to Mod-unlock-reated vaults)
 ### Complete breakdown on vault types/objectives (plus the above 4):
 https://discordapp.com/channels/1328761294085554176/1335338938700795924
 ### Loot (how much loot we want):
