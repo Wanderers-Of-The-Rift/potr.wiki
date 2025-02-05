@@ -1,6 +1,9 @@
 ### Terminology:
 https://discord.com/channels/1328761294085554176/1336023241193558137
 
+### Starting point:
+https://discord.com/channels/1328761294085554176/1336031587967565864
+
 ### Framework:
 https://discordapp.com/channels/1328761294085554176/1335395058517672089
 
