@@ -22,3 +22,6 @@ https://discordapp.com/channels/1328761294085554176/1335475989009924118
 
 ### Ability system:
 https://discordapp.com/channels/1328761294085554176/1335685067632017582
+
+### More Ability system
+https://discord.com/channels/1328761294085554176/1336031587967565864
