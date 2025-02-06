@@ -20,7 +20,7 @@ https://discordapp.com/channels/1328761294085554176/1335475989009924118
 
 ***
 
-### Skill ideas:
+### Skill Mechanics:
 https://discord.com/channels/1328761294085554176/1336830795389603921
 (also with skill trees points and mod to potentially implement)
 
