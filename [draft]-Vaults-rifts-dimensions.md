@@ -62,6 +62,9 @@ https://discordapp.com/channels/1328761294085554176/1335338938700795924
 ### Loot (how much loot we want):
 https://discord.com/channels/1328761294085554176/1336406662646337626
 
+### Puzzle Room(s) Ideas
+https://discord.com/channels/1328761294085554176/1336893205240746095
+
 ***
 
 ### Loot containers (plus locked):
