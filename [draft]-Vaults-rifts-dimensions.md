@@ -54,6 +54,8 @@ https://discordapp.com/channels/1328761294085554176/1335341383069732884
 https://discordapp.com/channels/1328761294085554176/1335643105285640202
 ### Mod-unlock-related vaults:
 https://discordapp.com/channels/1328761294085554176/1335647253481918624
+### Mod Rooms
+https://discord.com/channels/1328761294085554176/1337044151471968256 (mod-related rooms that can contain items related to the mod, to get basic components)
 ### Vault Resource Creation:
 https://discord.com/channels/1328761294085554176/1336421889001783306
 (tangent to Mod-unlock-reated vaults)
