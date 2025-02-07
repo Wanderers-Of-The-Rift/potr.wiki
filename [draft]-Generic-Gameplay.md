@@ -20,3 +20,6 @@ https://discord.com/channels/1328761294085554176/1336728751534248070
 
 ### Adding back Eternals
 https://discord.com/channels/1328761294085554176/1337082190248542340
+
+### Cost/drawback of dying
+https://discord.com/channels/1328761294085554176/1337243414910996582
