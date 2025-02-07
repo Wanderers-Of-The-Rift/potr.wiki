@@ -67,6 +67,9 @@ https://discord.com/channels/1328761294085554176/1336406662646337626
 ### Puzzle Room(s) Ideas
 https://discord.com/channels/1328761294085554176/1336893205240746095
 
+### Hidden / Locked rooms
+https://discord.com/channels/1328761294085554176/1337227080475082884
+
 ***
 
 ### Loot containers (plus locked):
@@ -86,3 +89,6 @@ https://discordapp.com/channels/1328761294085554176/1335808242722410517
 ### Collectibles
 https://discord.com/channels/1328761294085554176/1336728751534248070
 (cross-reference in Lore/Gear/Generic Gameplay/Vaults as it affects all areas)
+
+### Alternative to the Timer
+https://discord.com/channels/1328761294085554176/1337207956340605050
