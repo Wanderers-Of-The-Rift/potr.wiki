@@ -23,3 +23,6 @@ https://discord.com/channels/1328761294085554176/1337082190248542340
 
 ### Cost/drawback of dying
 https://discord.com/channels/1328761294085554176/1337243414910996582
+
+### Difficulty Options GUI
+https://discord.com/channels/1328761294085554176/1337430133891403889
