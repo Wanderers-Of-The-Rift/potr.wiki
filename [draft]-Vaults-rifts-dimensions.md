@@ -11,6 +11,8 @@ https://discordapp.com/channels/1328761294085554176/1335317440241995950
 
 ### Minimaps:
 https://discord.com/channels/1328761294085554176/1336599100568633364
+### Rift Mapper
+https://discord.com/channels/1328761294085554176/1337367822392623155
 
 ***
 
