@@ -24,6 +24,9 @@ https://discord.com/channels/1328761294085554176/1336085902820376798
 
 (this might slightly conflict with "gear crafting similar to tinker's", might need to be discussed together with that to reach a "compromise"?)
 
+### How to differentiate Base Weapons
+https://discordapp.com/channels/1328761294085554176/1337565567032361032
+
 ### Material Reinforcement:
 https://discord.com/channels/1328761294085554176/1336075654655115436
 
