@@ -29,3 +29,6 @@ https://discord.com/channels/1328761294085554176/1337430133891403889
 
 ### Main mod theme idea: Magitech
 https://discord.com/channels/1328761294085554176/1337435280608727060
+
+### Configurable Spring block
+https://discord.com/channels/1328761294085554176/1337207646670815252
