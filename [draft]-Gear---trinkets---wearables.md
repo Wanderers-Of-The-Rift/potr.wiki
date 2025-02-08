@@ -1,3 +1,6 @@
+### Gear system summarized
+https://docs.google.com/document/d/1RfoHSVI2cBjMnxmdfVjOY0-H5UCIkbWH-E9WTUo4IJI/edit?tab=t.0#heading=h.tqofljc78xtn
+
 ### Weapon Types
 https://discord.com/channels/1328761294085554176/1336355304887291985
 
